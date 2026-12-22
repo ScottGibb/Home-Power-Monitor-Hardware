@@ -5941,13 +5941,14 @@
 		)
 		(uuid "babe641d-94a1-46d0-84fa-ed839d11cdcf")
 	)
-	(label "+5V"
-		(at 162.56 22.86 0)
+	(global_label "+5V"
+		(shape input)
+		(at 162.56 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
 		(uuid "e2a2c69e-0db3-4900-88a8-c44b85b95ee9")
 	)
